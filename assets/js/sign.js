@@ -16,12 +16,12 @@ function showError(message) {
 
 async function loadSession() {
   if (!token) {
-    showError('This link is missing information. Please use the acknowledgment link sent to your email, or contact Tailored Care Living.');
+    showError('This link is missing information. Please use the acknowledgment link sent to your email, or call Tailored Care Living at 1-888-599-2504.');
     return;
   }
   const endpoint = window.TCL_CONFIG?.policySignSessionEndpoint;
   if (!endpoint || !endpoint.startsWith('https://')) {
-    showError('Acknowledgment delivery has not been configured yet. Please contact Tailored Care Living.');
+    showError('Acknowledgment delivery has not been configured yet. Please call Tailored Care Living at 1-888-599-2504.');
     return;
   }
   try {
@@ -40,7 +40,7 @@ async function loadSession() {
     loadingState.hidden = true;
     signForm.hidden = false;
   } catch (error) {
-    showError(error.message);
+    showError(`${error.message} For help, call 1-888-599-2504.`);
   }
 }
 
@@ -74,7 +74,7 @@ signForm.addEventListener('submit', async (event) => {
     successState.hidden = false;
     successState.focus();
   } catch (error) {
-    formError.textContent = `${error.message} Please try again or contact Tailored Care Living directly.`;
+    formError.textContent = `${error.message} Please try again or call 1-888-599-2504.`;
     formError.hidden = false;
     submitButton.disabled = false;
     submitButton.textContent = 'Sign & Submit';

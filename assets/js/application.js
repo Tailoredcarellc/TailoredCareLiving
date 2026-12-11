@@ -97,7 +97,7 @@ form.addEventListener('submit', async (event) => {
     success.hidden = false;
     success.focus();
   } catch (error) {
-    errorSummary.textContent = `${error.message} Please try again later or contact Tailored Care Living directly.`;
+    errorSummary.textContent = `${error.message} Please try again later or call 1-888-599-2504.`;
     errorSummary.hidden = false;
     submit.disabled = false;
     submit.textContent = 'Join Interest List';
