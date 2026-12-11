@@ -654,7 +654,7 @@
         "toEmail": "={{ $('Validate and Normalize').item.json.requesterEmail }}",
         "subject": "=Your placement request was received — {{ $('Validate and Normalize').item.json.reference }}",
         "emailFormat": "text",
-        "text": "=Hello {{ $('Validate and Normalize').item.json.requesterName }},\n\nThank you for contacting Tailored Care Placement Agency. We received your placement request.\n\nReference number: {{ $('Validate and Normalize').item.json.reference }}\n\nA member of our team will call to discuss options privately. Placement is not guaranteed, and a signed consent will be completed before any move.\n\nQuestions or an urgent placement? Call 1-888-599-2504. If this is an emergency, call 911.\n\nPlease do not reply with Social Security, banking, medical, or benefit account numbers.\n\nTailored Care Placement Agency",
+        "text": "=Hello {{ $('Validate and Normalize').item.json.requesterName }},\n\nThank you for contacting Tailored Care Placement Agency. We received your placement request.\n\nReference number: {{ $('Validate and Normalize').item.json.reference }}\n\nA member of our team will call to discuss options privately. Placement is not guaranteed, and a signed consent will be completed before any move.\n\nQuestions or an urgent placement? Call 1-888-599-2504 or email team@tailoredcarelivingllc.com. If this is an emergency, call 911.\n\nPlease do not reply with Social Security, banking, medical, or benefit account numbers.\n\nTailored Care Placement Agency",
         "options": {
           "appendAttribution": false
         }

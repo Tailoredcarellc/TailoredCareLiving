@@ -332,7 +332,7 @@
         "toEmail": "={{ $('Build Signature Record').item.json.email }}",
         "subject": "Your Tailored Care Living acknowledgment is on file",
         "emailFormat": "text",
-        "text": "=Hello {{ $('Build Signature Record').item.json.fullName }},\n\nThis confirms your electronic signature on the Tailored Care Living Policy & Procedure Manual ({{ $('Build Signature Record').item.json.docVersion }}) was received on {{ $('Build Signature Record').item.json.signedAt }}.\n\nSigned by: {{ $('Build Signature Record').item.json.signerName }}\n\nPlease keep this email for your records. Tailored Care Living will follow up with any remaining move-in steps.\n\nTailored Care Living",
+        "text": "=Hello {{ $('Build Signature Record').item.json.fullName }},\n\nThis confirms your electronic signature on the Tailored Care Living Policy & Procedure Manual ({{ $('Build Signature Record').item.json.docVersion }}) was received on {{ $('Build Signature Record').item.json.signedAt }}.\n\nSigned by: {{ $('Build Signature Record').item.json.signerName }}\n\nPlease keep this email for your records. Tailored Care Living will follow up with any remaining move-in steps.\n\nQuestions? Call 1-888-599-2504 or email team@tailoredcarelivingllc.com.\n\nTailored Care Living",
         "options": {
           "appendAttribution": false
         }
